@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "csl": {
+      "command": "D:/xm/CSL/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "csl_mcp.server"
+      ],
+      "env": {
+        "PYTHONPATH": "D:/xm/CSL/src",
+        "CSL_DB_PATH": "D:/xm/CSL/data/csl.sqlite"
+      }
+    }
+  }
+}
